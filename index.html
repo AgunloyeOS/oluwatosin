@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oluwatosin Agunloye, software developer and founder of Onexa.">
+    <title>Oluwatosin Agunloye — Developer Portfolio</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- Navigation Bar -->
+    <header class="site-header container">
+
+        <div class="site-identity">
+            <a href="#top" class="wordmark">Oluwatosin Agunloye</a>
+            <p class="site-specialization">Full-Stack Software Engineer</p>
+        </div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <!-- Portfolio Terminal -->
+        <section class="terminal" aria-labelledby="terminal-title" hidden>
+
+            <div class="terminal-heading">
+                <h2 id="terminal-title">oluwatosin@portfolio:~$ welcome</h2>
+
+                <p>
+                    Hi, I’m Oluwatosin Agunloye, a full-stack software engineer.
+                </p>
+                <br>
+                <p>
+                    Welcome to my interactive portfolio terminal!
+                </p>
+
+                <p id="command-hint" class="muted">
+                    Type <code>help</code> and press Enter to see available commands, or use the navigation above.
+                </p>
+            </div>
+
+
+            <div
+                id="terminal-output"
+                role="log"
+                aria-label="Command output"
+                tabindex="0"
+            ></div>
+
+            <form class="terminal-form">
+                <label for="command-input" class="command">
+                    <span aria-hidden="true">oluwatosin@portfolio:~$</span>
+                    <span class="visually-hidden">Portfolio command</span>
+                </label>
+
+                <input
+                    id="command-input"
+                    type="text"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    enterkeyhint="go"
+                    maxlength="100"
+                    aria-describedby="command-hint"
+                >
+            </form>
+
+        </section>
+
+
+        <!-- Selected Work -->
+        <section class="portfolio-section" id="work">
+
+            <h2>Selected work</h2>
+
+            <div class="project-list">
+                <p class="terminal-output-heading">🚀 Projects:</p>
+
+                <article class="project">
+                    <h3>Tedo</h3>
+                    <p>A proptech platform focused on simplifying property discovery and renting.</p>
+                    <p>Technologies: React.js, Next.js, TypeScript, NestJS, Nodejs, PostgreSQL, Tailwind CSS, Docker.</p>
+                    <ul class="dash-list">
+                        <li>Built the property discovery interface using Next.js, React.js, and TypeScript.</li>
+                        <li>Implemented property categories, search, sorting, recommended homes carousel, and a masonry-style property listing feed.</li>
+                        <li>Built reusable property listing and recommendation components.</li>
+                        <li>Implemented responsive layouts and local asset management.</li>
+
+                    </ul>
+                    <p class="muted">Status: In development</p>
+                </article>
+
+                <article class="project">
+                    <h3>Scissor</h3>
+                    <p>A responsive landing page for a URL-shortening product, built with HTML and CSS.</p>
+
+                    <div class="profile-links">
+                        <span class="muted">Links:</span>
+                        <a href="https://agunloyeos.github.io/first-semester-assessment-2/"
+                        target="_blank" rel="noopener">Live site</a>
+                        <a href="https://github.com/AgunloyeOS/first-semester-assessment-2"
+                        target="_blank" rel="noopener">Source</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <h3>Chatter</h3>
+                    <p>A responsive landing page for a digital library, built with HTML and CSS.</p>
+
+                    <div class="profile-links">
+                        <span class="muted">Links:</span>
+                        <a href="https://agunloyeos.github.io/first-semester-project-exam/"
+                        target="_blank" rel="noopener">Live site</a>
+                        <a href="https://github.com/AgunloyeOS/first-semester-project-exam/"
+                        target="_blank" rel="noopener">Source</a>
+           
+                </article>
+
+                <article class="project">
+                    <h3>Movie API</h3>
+                    <p>A FastAPI backend for movie listings and comments.</p>
+                     <p>Technologies: Python, FastAPI, Pytest, JWT authentication, PostgreSQL database.</p>
+
+                    <div class="profile-links">
+                        <span class="muted">Links:</span>
+                        <a href="https://github.com/AgunloyeOS/movie_api"
+                        target="_blank" rel="noopener">Source</a>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="portfolio-section" id="about">
+
+            <h2>About</h2>
+
+            <div class="about-text">
+                <p>👋 Hello, I'm Oluwatosin Agunloye!</p>
+                 <p>I'm a Software Engineer with expertise in full-stack development.</p>
+                <p>Background:</p>
+                <ul class="dash-list">
+                    <li>Founder at Tedo, a proptech venture focused on simplifying property discovery and renting.</li>
+                    <li>Experienced in backend development with Python, FastAPI, REST APIs, and PostgreSQL.</li>
+                    <li>Building across the full stack with JavaScript, TypeScript, React, and Next.js.</li>
+                    <li>Familiar with API design, database management, authentication, and software development principles.</li>
+                    <li>Interested in software architecture, scalable systems, and emerging technologies.</li>
+                    <li>Currently advancing my skills in Full-Stack Engineering at AltSchool Africa.</li>
+                </ul>
+
+
+                <p><strong>Beyond coding:</strong>  I enjoy researching cryptocurrency, exploring blockchain technology, 
+                Web3 ecosystems, and emerging opportunities in the digital asset space. I'm also passionate about 
+                entrepreneurship, continuous learning, and exploring innovative ideas.</p>
+                
+                <p>Feel free to explore using the 'prjects', 'skills' and 'contact' commands!
+                </p>
+            </div>
+
+        </section>
+
+               <!-- Technical Skills -->
+        <section class="portfolio-section" id="skills" hidden>
+
+            <div class="skills-output">
+                <h2 class="terminal-output-heading">💻 Technical Skills:</h2>
+
+                <p>Programming Languages:</p>
+                <ul class="skills-list dash-list">
+                    <li>Python</li>
+                    <li>JavaScript/TypeScript</li>
+                    <li>SQL (PostgreSQL)</li>
+                </ul>
+
+                <ul class="skills-list dash-list">
+                    <p>Frontend:</p>
+                    <li>Semantic HTML</li>
+                    <li>CSS 3</li>
+                    <li>React.js/Next.js</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+
+                <ul class="skills-list dash-list">
+                    <p>Backend:</p>
+                    <li>Node.js/Express</li>
+                    <li>NestJS</li>
+                    <li>FastAPI</li>
+                    <li>REST API Development</li>
+                </ul>
+
+                <ul class="skills-list dash-list">
+                    <p>Clound & Devops:</p>
+                    <li>AWS</li>
+                    <li>Vercel</li>
+                    <li>Docker</li>
+                    <li>Github Actions</li>
+                    <li>CI/CD</li>
+                </ul>
+
+                <ul class="skills-list dash-list">
+                    <p>Tools:</p>
+                    <li>Git</li>
+                    <li>Github</li>
+                    <li>Postman</li>
+                    <li>VS Code</li>
+                    <li>Swagger/OpenAPI</li>
+                </ul>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- Education -->
+        <section class="portfolio-section" id="education" hidden>
+            <h2>Education</h2>
+
+            <div class="education-text">
+                <p>🎓 Education:</p>
+            
+                <p>
+                Higher National Diploma (HND) in Accounting
+                </p>
+                <ul class="dash-list">
+                    <li>Focused on Financial Accounting and Reporting, Cost and Management Accounting, Auditing and Internal Controls, Business Finance and Financial Management, Taxation and Regulatory Compliance, Business Mathematics and Statistical Analysis</li>
+                    <li>Relevant coursework: Analytical skills, Data interpretation and management, Financial systems and workflows</li>
+                </ul>
+                <p>Additional Learning:</p>
+                <ul class="dash-list">
+                    <li>AltSchool Africa – Diploma in Software Engineering (Backend Engineering).</li>
+                    <li>AltSchool Africa – AI Full-Stack Engineering Programme (2026).</li>
+                    <li>ALX – AI Career Essentials (AICE).</li>
+                    <li>Self-directed learning in software engineering, web development, and emerging technologies.</li>
+                </ul>
+
+            </div>
+            
+            </section>
+
+        <!-- Certifications -->
+
+
+
+        <section class="portfolio-section" id="certifications" hidden>
+            <div class="certification-output">
+                <h2 class="terminal-output-heading">🏆 Certifications:</h2>
+                <h3 class="terminal-output-heading">Technical Certifications:</h3>
+
+                <ul class="certification-list dash-list">
+                    <li>
+                    <strong>Backend Engineering Certificate</strong> — Altschool Africa
+                    <a href="https://store.altschoolafrica.com/certificates/alt-ALT/SOE/023/3383-1737542884730499457.pdf?_gl=1*1txvcu*_gcl_au*MTUyNzUyNzMzNC4xNzg4MjgzODA3LjE0MzE0MjUwNzkuMTc5NTc3ODE5Ny4xNzk1Nzc4MzIzLjE4NzY3MDE4NjguMTc5NTc3ODE5Ny4xNzk1Nzc4MzIz"
+                    target="_blank"
+                    rel="noopener">
+                        Link
+                    </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="portfolio-section" id="contact">
+
+            <div class="profile-links contact-lines">
+                <p>📤 Get In Touch:</p>
+
+                <div>Email: <a href="mailto:oluwatosinagunloye@gmail.com">oluwatosinagunloye@gmail.com</a></div>
+                <div>Phone: <a href="tel:+2347066428028">+2347066428028</a></div>
+                <div>GitHub: <a href="https://github.com/AgunloyeOS">@AgunloyeOS</a></div>
+                <div>LinkedIn: <a href="https://www.linkedin.com/in/oluwatosinagunloye/">/in/oluwatosinagunloye</a></div>
+                <div>X: <a href="https://x.com/agunloyeos">@agunloyeos</a></div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer container">
+        <span>oluwatosin@portfolio:~$</span>
+        <time id="portfolio-clock"></time>
+    </footer>
+
+</body>
+
+</html>
