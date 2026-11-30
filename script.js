@@ -150,10 +150,14 @@ function showCommandOutput(typedCommand, command) {
             const commandName = document.createElement("code");
             commandName.textContent = name;
 
-            const commandDescription = document.createElement("span");
-            commandDescription.textContent = "- " + description;
+            const separator = document.createElement("span");
+            separator.textContent = "-";
+            separator.setAttribute("aria-hidden", "true");
 
-            item.append(commandName, commandDescription);
+            const commandDescription = document.createElement("span");
+            commandDescription.textContent = description;
+
+            item.append(commandName, separator, commandDescription);
             list.append(item);
         }
 

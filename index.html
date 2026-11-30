@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Oluwatosin Agunloye, software developer and founder of Onexa.">
-    <title>Oluwatosin Agunloye — Developer Portfolio</title>
+    <title>Oluwatosin Agunloye</title>
+    <link rel="icon" type="image/jpeg" href="./assets/images/myicon.JPG">
     <link rel="stylesheet" href="./styles.css">
     <script src="./script.js" defer></script>
 </head>
@@ -65,16 +66,19 @@
                     <span class="visually-hidden">Portfolio command</span>
                 </label>
 
-                <input
-                    id="command-input"
-                    type="text"
-                    autocomplete="off"
-                    autocapitalize="off"
-                    spellcheck="false"
-                    enterkeyhint="go"
-                    maxlength="100"
-                    aria-describedby="command-hint"
-                >
+                <div class="terminal-input">
+                    <input
+                        id="command-input"
+                        type="text"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        enterkeyhint="go"
+                        maxlength="100"
+                        aria-describedby="command-hint"
+                    >
+                    <span class="terminal-caret" aria-hidden="true"></span>
+                </div>
             </form>
 
         </section>

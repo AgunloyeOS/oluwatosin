@@ -246,7 +246,7 @@ ul.dash-list {
 
 .terminal-help-list li {
     display: grid;
-    grid-template-columns: 14ch minmax(0, 1fr);
+    grid-template-columns: 14ch auto minmax(0, 1fr);
     column-gap: 0.5rem;
 }
 
@@ -273,8 +273,40 @@ ul.dash-list {
     cursor: text;
 }
 
-.terminal-form input {
+
+.terminal-input {
     flex: 1;
+    min-width: 0;
+    position: relative;
+}
+
+.terminal-caret {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 2px;
+    height: 1em;
+    transform: translateY(-50%);
+    background: var(--accent);
+    pointer-events: none;
+}
+
+.terminal-input:focus-within .terminal-caret {
+    display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .terminal-caret {
+        animation: terminal-blink 1s step-end infinite;
+    }
+}
+
+@keyframes terminal-blink {
+    50% { opacity: 0; }
+}
+
+.terminal-form input {
+    width: 100%;
     min-width: 0;
     min-height: 2.75rem;
     padding: 0;
